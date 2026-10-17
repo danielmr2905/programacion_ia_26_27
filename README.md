@@ -1,1 +1,2 @@
-# programacion_ia_26_27
+# Programación de Inteligencia Artificial - 26/27
+## Autor: Daniel Martínez Ramos
